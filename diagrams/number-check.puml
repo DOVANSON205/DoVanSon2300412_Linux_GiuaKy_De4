@@ -1,0 +1,24 @@
+@startuml
+skinparam defaultFontName Liberation Sans
+title Luồng xử lý number_check.sh
+start
+:Nhập một số nguyên;
+if (Dữ liệu hợp lệ?) then (Không)
+  :Thông báo lỗi;
+  stop
+else (Có)
+  if (Chia hết cho 2?) then (Có)
+    :In "Số chẵn";
+  else (Không)
+    :In "Số lẻ";
+  endif
+  if (Số > 0?) then (Có)
+    :In "Số dương";
+  elseif (Số < 0?) then (Có)
+    :In "Số âm";
+  else (Số 0)
+    :In "Số không âm, không dương";
+  endif
+endif
+stop
+@enduml

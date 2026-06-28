@@ -1,0 +1,19 @@
+@startuml
+skinparam defaultFontName Liberation Sans
+title Luồng xử lý factorial.py
+start
+:Nhập số nguyên n;
+if (n < 0?) then (Có)
+  :Thông báo n phải không âm;
+  stop
+else (Không)
+  :factorial = 1;
+  :number = 2;
+  while (number <= n?) is (Có)
+    :factorial = factorial * number;
+    :number = number + 1;
+  endwhile (Không)
+  :In kết quả;
+endif
+stop
+@enduml
